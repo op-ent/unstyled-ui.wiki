@@ -1,7 +1,3 @@
 - [Home](./home)
-- <details>
-  <summary>Components</summary>
-  
+- Components
   - [Button](./Component:-button)
-  
-  </details>
