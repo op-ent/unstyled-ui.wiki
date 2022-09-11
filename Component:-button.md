@@ -17,7 +17,7 @@ Buttons are used primarily for actions. Depending on its variant, its value vari
 | loader | `React.ReactElement`| `<div>...</div>` | Spinner shown when `loading` is set to `true`. |
 | loadingText | `string` | - | Adds a custom loading text next to the spinner. |
 | loadingPlacement | `"left" \| "right"` | `"left"` | Sets the spinner placement. |
-| unstyled | `boolean` | `false` | Disabled any applied styles except the ones in `className` or `style`. |
+| unstyled | `boolean` | `false` | Disables any applied styles from global configuration. |
 | as | `React.ElementType` | `button` | Default HTML tag. |
 
 **+ all props derived from `as`**
