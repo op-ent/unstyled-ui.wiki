@@ -8,3 +8,4 @@
   - [Toast](./Component:-Toast)
   - [Icon](./Component:-Icon)
   - [Heading](./Component:-Heading)
+  - [Paragraph](./Component:-Paragraph)
