@@ -1,3 +1,4 @@
 - [Home](./home)
 - Components
   - [Button](./Component:-button)
+  - [ButtonGroup](./Component:-ButtonGroup)
