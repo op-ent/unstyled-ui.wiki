@@ -2,3 +2,5 @@
 - Components
   - [Button](./Component:-button)
   - [ButtonGroup](./Component:-ButtonGroup)
+  - [IconButton](./Component:-IconButton)
+  - [Icon](./Component:-Icon)
