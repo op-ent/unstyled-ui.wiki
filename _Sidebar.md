@@ -4,3 +4,6 @@
   - [ButtonGroup](./Component:-ButtonGroup)
   - [IconButton](./Component:-IconButton)
   - [Icon](./Component:-Icon)
+  - [Switch](./Component:-Switch)
+  - [Toast](./Component:-Toast)
+  - [Modal](./Component:-Modal)
