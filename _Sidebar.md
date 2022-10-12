@@ -6,4 +6,5 @@
   - [Icon](./Component:-Icon)
   - [Switch](./Component:-Switch)
   - [Toast](./Component:-Toast)
-  - [Modal](./Component:-Modal)
+  - [Icon](./Component:-Icon)
+  - [Heading](./Component:-Heading)
