@@ -9,3 +9,5 @@
   - [Icon](./Component:-Icon)
   - [Heading](./Component:-Heading)
   - [Paragraph](./Component:-Paragraph)
+  - [CircularProgress](./Component:-CircularProgress)
+  - [LinearProgress](./Component:-LinearProgress)
